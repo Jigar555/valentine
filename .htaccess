@@ -2,7 +2,7 @@
 RewriteEngine On
 
 # Set base directory (adjust if your project is in a subdirectory)
-RewriteBase /valentine_project/
+RewriteBase /
 
 # Force HTTPS (optional but recommended)
 # RewriteCond %{HTTPS} off
@@ -14,8 +14,8 @@ RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(.+)$ $1.html [L]
 
-# Default document - serve index.html as default (JavaScript handles redirect to create.html)
-DirectoryIndex index.html create.html
+# Default document - serve index.html (Create Page) as default
+DirectoryIndex index.html proposal.html
 
 # Enable CORS (if needed for external resources)
 <IfModule mod_headers.c>
@@ -40,4 +40,4 @@ DirectoryIndex index.html create.html
 Options -Indexes
 
 # Custom error pages (optional)
-# ErrorDocument 404 /valentine_project/create.html
+# ErrorDocument 404 /index.html

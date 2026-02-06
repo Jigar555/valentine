@@ -23,8 +23,8 @@ function personalizePage() {
         nameDisplay.textContent = `, ${name}`;
     } else {
         // If no name in URL, redirect to create page
-        if (!window.location.pathname.includes('create.html')) {
-            window.location.href = 'create.html';
+        if (!window.location.pathname.includes('index.html') && window.location.pathname !== '/') {
+            window.location.href = 'index.html';
         }
     }
 }

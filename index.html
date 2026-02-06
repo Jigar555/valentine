@@ -4,33 +4,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valentine's Proposal</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Create Your Valentine's Message</title>
+    <link rel="stylesheet" href="create.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JJX7EK6TL5"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-JJX7EK6TL5');
+    </script>
 </head>
 
 <body>
     <div class="container">
-        <div id="proposal-card" class="card">
+        <div class="card">
             <img src="cute_cat.png" alt="Cute Cat" class="cat-img">
-            <h1>Will you be my valentine<span id="name-display"></span>?</h1>
-            <div class="buttons">
-                <button id="yes-btn">Yes</button>
-                <button id="no-btn">No</button>
-            </div>
-            <p id="no-msg" class="hidden">"No" seems a bit shy 😉</p>
-        </div>
+            <h1>Create Your Valentine's Proposal 💕</h1>
+            <p class="subtitle">Enter your valentine's name to create a personalized link</p>
 
-        <div id="success-card" class="card hidden">
-            <h1>YAY! 🎉</h1>
-            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpwaHl6M2txMmd4ZXZ4ZXZ4ZXZ4ZXZ4ZXZ4ZXZ4ZXZ4ZXZ4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKDkDbIDJieKbVm/giphy.gif"
-                alt="Celebration GIF" class="success-gif">
+            <div class="input-section">
+                <input type="text" id="valentine-name" placeholder="Enter their name..." maxlength="30">
+                <button id="generate-btn">Generate Link</button>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <p class="success-msg">✨ Your personalized link is ready!</p>
+                <div class="link-container">
+                    <input type="text" id="generated-link" readonly>
+                    <button id="copy-btn">
+                        <span id="copy-text">Copy</span>
+                        <span id="copied-text" class="hidden">Copied!</span>
+                    </button>
+                </div>
+                <p class="hint">Share this link with your valentine! 💌</p>
+                <button id="preview-btn" class="preview-btn">Preview Message</button>
+            </div>
         </div>
     </div>
     <footer class="copyright">
         © 2026 <a href="https://www.sanchalbusiness.com" target="_blank">Sanchal Business</a>
     </footer>
     </div>
-    <script src="script.js"></script>
+    <script src="create.js"></script>
 </body>
 
 </html>

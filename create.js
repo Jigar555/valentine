@@ -25,7 +25,12 @@ generateBtn.addEventListener('click', () => {
     const encodedName = encodeURIComponent(name);
 
     // Generate the full URL with hash
-    const baseUrl = window.location.origin + window.location.pathname.replace('create.html', 'index.html');
+    let baseUrl = window.location.origin + window.location.pathname;
+    if (baseUrl.endsWith('/')) {
+        baseUrl += 'proposal.html';
+    } else {
+        baseUrl = baseUrl.replace('index.html', 'proposal.html');
+    }
     const fullUrl = `${baseUrl}#${encodedName}`;
 
     // Display the link
