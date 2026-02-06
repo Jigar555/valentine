@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Valentine's Message</title>
+    <link rel="stylesheet" href="create.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="cute_cat.png" alt="Cute Cat" class="cat-img">
+            <h1>Create Your Valentine's Proposal 💕</h1>
+            <p class="subtitle">Enter your valentine's name to create a personalized link</p>
+
+            <div class="input-section">
+                <input type="text" id="valentine-name" placeholder="Enter their name..." maxlength="30">
+                <button id="generate-btn">Generate Link</button>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <p class="success-msg">✨ Your personalized link is ready!</p>
+                <div class="link-container">
+                    <input type="text" id="generated-link" readonly>
+                    <button id="copy-btn">
+                        <span id="copy-text">Copy</span>
+                        <span id="copied-text" class="hidden">Copied!</span>
+                    </button>
+                </div>
+                <p class="hint">Share this link with your valentine! 💌</p>
+                <button id="preview-btn" class="preview-btn">Preview Message</button>
+            </div>
+        </div>
+    </div>
+    <footer class="copyright">
+        © 2026 <a href="https://www.sanchalbusiness.com" target="_blank">Sanchal Business</a>
+    </footer>
+    </div>
+    <script src="create.js"></script>
+</body>
+
+</html>

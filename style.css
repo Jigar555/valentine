@@ -1,0 +1,82 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #fce4ec;
+    /* Soft pink background */
+    font-family: 'Arial', sans-serif;
+    padding: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.cat-img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 10px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#yes-btn {
+    background-color: #f06292;
+    color: white;
+}
+
+#no-btn {
+    background-color: #e0e0e0;
+    transition: all 0.1s ease;
+    /* Makes the "running away" look smooth */
+}
+
+.hidden {
+    display: none;
+}
+
+
+.copyright {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.5);
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    z-index: 1000;
+}
+
+.copyright a {
+    color: #d97aa0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.copyright a:hover {
+    color: #c96791;
+    text-decoration: underline;
+}

@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #ffc3d5 0%, #e8b4d4 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.card {
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cat-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+#valentine-name {
+    padding: 15px 20px;
+    border: 2px solid #ffc3d5;
+    border-radius: 15px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#valentine-name:focus {
+    border-color: #d97aa0;
+    box-shadow: 0 0 0 3px rgba(217, 122, 160, 0.1);
+}
+
+#generate-btn {
+    padding: 15px 30px;
+    background: linear-gradient(135deg, #d97aa0 0%, #c96791 100%);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(217, 122, 160, 0.4);
+}
+
+#generate-btn:active {
+    transform: translateY(0);
+}
+
+#generate-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.result-section {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 2px solid #ffc3d5;
+    animation: slideDown 0.4s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        max-height: 0;
+    }
+
+    to {
+        opacity: 1;
+        max-height: 500px;
+    }
+}
+
+.success-msg {
+    color: #d97aa0;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.link-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#generated-link {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #ffc3d5;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fff9fb;
+    color: #333;
+}
+
+#copy-btn {
+    padding: 12px 25px;
+    background: #d97aa0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 80px;
+}
+
+#copy-btn:hover {
+    background: #c96791;
+}
+
+#copy-btn:active {
+    transform: scale(0.95);
+}
+
+.hint {
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.preview-btn {
+    padding: 12px 30px;
+    background: white;
+    color: #d97aa0;
+    border: 2px solid #d97aa0;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.preview-btn:hover {
+    background: #d97aa0;
+    color: white;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .card {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .cat-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .link-container {
+        flex-direction: column;
+    }
+
+    #copy-btn {
+        width: 100%;
+    }
+}
+
+
+.copyright {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    padding: 12px 20px;
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.5);
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.5);
+    z-index: 1000;
+}
+
+.copyright a {
+    color: #d97aa0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.copyright a:hover {
+    color: #c96791;
+    text-decoration: underline;
+}
